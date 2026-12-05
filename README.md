@@ -1,5 +1,18 @@
 ## Hi there 👋
 
+# I'm Sen, a student from Sri Lanka, currently situated in Australia.
+### I'm a complete beginner to this *whatveer this is supposed to be*.
+## Even though I am stumbling through this, I'm loving every second of it. :)
+
+
+•.,¸,.•*`•.,¸¸,.•*¯ ╭━━━━╮
+•.,¸,.•*¯`•.,¸,.•*¯.|:::::::::: /\___/\
+•.,¸,.•*¯`•.,¸,.•* <|:::::::::(｡ ●ω●｡)
+•.,¸,.•¯•.,¸,.•╰ * し------し---   Ｊ
+
+
+
+
 <!--
 **Protaxevader21/Protaxevader21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
